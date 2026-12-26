@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEFR ReadingMaster</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #172554;
+    }
+    header {
+      background: #123c85;
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+    }
+    .container {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 15px;
+    }
+    .card {
+      background: white;
+      padding: 22px;
+      margin: 15px 0;
+      border-radius: 14px;
+      box-shadow: 0 3px 12px #0001;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: 0;
+      padding: 13px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 5px;
+    }
+    button:hover { background: #1d4ed8; }
+    .levels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .levels button { width: 100%; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📚 CEFR ReadingMaster</h1>
+    <p>Improve Your English Reading Skills</p>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>Welcome to ReadingMaster!</h2>
+      <p>Choose your English level:</p>
+      <div class="levels">
+        <button onclick="chooseLevel('A1')">A1</button>
+        <button onclick="chooseLevel('A2')">A2</button>
+        <button onclick="chooseLevel('B1')">B1</button>
+        <button onclick="chooseLevel('B2')">B2</button>
+        <button onclick="chooseLevel('C1')">C1</button>
+        <button onclick="chooseLevel('C2')">C2</button>
+      </div>
+    </div>
+    <div class="card" id="result">
+      <h2>Start Learning 🚀</h2>
+      <p>Select a level to begin.</p>
+    </div>
+  </main>
+
+  <script>
+    function chooseLevel(level) {
+      document.getElementById("result").innerHTML =
+        "<h2>" + level + " Reading</h2>" +
+        "<p>You selected " + level + " level!</p>" +
+        "<p>50 Mock Tests coming soon.</p>";
+    }
+  </script>
+</body>
+</html>
